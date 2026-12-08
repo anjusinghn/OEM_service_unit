@@ -241,7 +241,7 @@ The system never depends on AI. Heuristics are the foundation. AI is an enrichme
 
 ```bash
 # 1. Clone and install
-git clone https://github.com/kaizen403/OEM_service_unit.git
+git clone https://github.com/anjusinghn/OEM_service_unit.git
 cd OEM_service_unit
 pnpm install
 
@@ -421,9 +421,3 @@ pnpm dev:simulator     # Simulator only
 3. Make changes
 4. Run `pnpm typecheck` and `pnpm build` to verify
 5. Open a pull request
-
----
-
-<p align="center">
-  Built by <a href="https://github.com/kaizen403">kaizen403</a>
-</p>

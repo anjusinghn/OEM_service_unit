@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/kazindustries-Service%20Orchestration-6C3FE8?style=for-the-badge&labelColor=0a0a0a" alt="kazindustries" />
+  <img src="https://img.shields.io/badge/OEM%20Industries-Service%20Orchestration-6C3FE8?style=for-the-badge&labelColor=0a0a0a" alt="OEM Industries" />
 </p>
 
-<h1 align="center">kazindustries</h1>
+<h1 align="center">OEM Industries</h1>
 
 <p align="center">
   <strong>AI-driven service orchestration for commercial vehicle fleets</strong>
@@ -35,11 +35,11 @@
 
 ---
 
-## Why kazindustries?
+## Why OEM Industries?
 
 Fleet operators lose millions to unplanned downtime. A truck breaks down on the highway. A bus needs urgent repairs during peak hours. Without intelligent prioritization, critical vehicles wait while routine maintenance gets attention.
 
-**kazindustries solves this by automating the entire service decision pipeline:**
+**OEM Industries solves this by automating the entire service decision pipeline:**
 
 - **Ingest** telemetry from OEM clouds (Tata Fleet Edge, Ashok Leyland iAlert, Mahindra DiGiSENSE, and more)
 - **Score** vehicle health across 8 subsystems in real-time
@@ -329,7 +329,7 @@ The platform works fully without AI — heuristic scoring handles all core funct
 ## Project Structure
 
 ```
-kazindustries/
+OEM_service_unit/
 │
 ├── apps/
 │   ├── api/              Express REST API + SSE server
